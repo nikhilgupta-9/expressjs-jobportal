@@ -18,6 +18,10 @@ app.get('/', (req, res) => {
 res.render('index', { name: "Nikhil"});
 })
 
+app.get('/', (req, res)=>{
+    res.sendFile(path.join(__dirname, 'public', 'index.html'))
+})
+
 // start server
 app.listen(PORT, () => {
     console.log(`Server running on http://localhost:${PORT}`);
